@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # TYPO3 Site / Project Conformance Skill
 
 Conformance and hardening for **deployable TYPO3 v14 site/project repositories**
@@ -153,7 +153,7 @@ workflow, with the runner's `python3`.
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
   ownership, roles, and how decisions are made and disputes resolved.
@@ -207,4 +207,5 @@ the Betterleaks scan.
 ## License
 
 Code MIT, content CC-BY-SA-4.0 — see `LICENSE-MIT` and `LICENSE-CC-BY-SA-4.0`.
-© Netresearch DTT GmbH.
+
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)

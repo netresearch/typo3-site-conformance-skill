@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 """Behaviour tests for the bundled conformance checker.
 
 Covers skills/typo3-site-conformance/checker/check.py and gen_rules.py:
