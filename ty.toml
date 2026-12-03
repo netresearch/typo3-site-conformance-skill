@@ -1,0 +1,5 @@
+# ty runs without the checker's dependency installed (uvx ty check, no virtual
+# environment). check.py and its tests import PyYAML, so that import cannot
+# resolve there.
+[analysis]
+allowed-unresolved-imports = ["yaml"]
