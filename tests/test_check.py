@@ -27,6 +27,7 @@ import sys
 import tempfile
 import unittest
 import unittest.mock
+from collections.abc import Mapping
 
 try:
     import yaml  # noqa: F401  (imported by check.py; fail here with a clear message)
@@ -43,6 +44,9 @@ CHECKER = REPO / "skills" / "typo3-site-conformance" / "checker"
 
 def _load(name: str):
     spec = importlib.util.spec_from_file_location(name, CHECKER / f"{name}.py")
+    assert spec is not None and spec.loader is not None, (
+        f"cannot load {name}.py from {CHECKER}"
+    )
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -234,7 +238,7 @@ def _git(root: pathlib.Path, *args: str) -> None:
     )
 
 
-def build_repo(root: pathlib.Path, files: dict[str, str | None]) -> pathlib.Path:
+def build_repo(root: pathlib.Path, files: Mapping[str, str | None]) -> pathlib.Path:
     """Write `files` below `root` (a None value skips the file), add the
     CLAUDE.md -> AGENTS.md symlink and stage everything in a fresh git index."""
     for rel, content in files.items():
