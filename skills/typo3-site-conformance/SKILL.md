@@ -5,13 +5,13 @@ name: typo3-site-conformance
 description: "Use when assessing or hardening a deployable TYPO3 SITE/PROJECT repo (composer type:project + Docker/Compose) — not an extension. Triggers on: compose.yaml/docker-compose.yml + config/sites or config/system in a TYPO3 repo, site conformance, gold standard, project conformance, container/Compose topology, Concourse pipeline review, supply-chain (Trivy/SBOM/cosign), secret-free settings.php/additional.php, Valkey cache, ofelia scheduler, image digest pinning, .gitlab-ci validate-only. For EXTENSION quality use typo3-conformance instead."
 metadata:
   version: "1.0.2"
-  repository: https://github.com/netresearch/typo3-site-conformance-skill
+  repository: https://github.com/lufox-digital/typo3-site-conformance-skill
   author: Lufox Digital GmbH
 ---
 
 # TYPO3 Site / Project Conformance
 
-Score and harden a **deployable TYPO3 site distribution** against the Netresearch
+Score and harden a **deployable TYPO3 site distribution** against the Lufox
 gold standard. This is the **site/project** counterpart to `typo3-conformance`
 (which scopes to *extensions*).
 
@@ -38,7 +38,7 @@ needs no external checkout to run:
 
 `typo3-14-gold` is a runnable **reference implementation** that scores 100 %;
 `typo3-project-standard` is the human-readable companion. Both are
-Netresearch-internal and optional. Propose rule changes in `gen_rules.py`.
+Lufox-internal and optional. Propose rule changes in `gen_rules.py`.
 
 ## The seven rule families
 
