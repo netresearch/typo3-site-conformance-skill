@@ -4,7 +4,7 @@
 
 Conformance and hardening for **deployable TYPO3 v14 site/project repositories**
 — the site/project counterpart to the extension-scoped
-[`typo3-conformance`](https://github.com/netresearch/typo3-conformance-skill).
+[`typo3-conformance`](https://github.com/lufox-digital/typo3-conformance-skill).
 
 ## What this skill solves
 
@@ -13,7 +13,7 @@ TYPO3 work splits into two worlds: reusable **extensions** (packages,
 Docker/Compose, CI/CD, secrets, runtime). The existing conformance skill covers
 extensions; this one covers the **site/project** half — repository layout,
 container topology, Concourse pipeline, supply-chain gating, secret handling,
-and the Valkey/ofelia runtime — against the Netresearch gold standard.
+and the Valkey/ofelia runtime — against the Lufox gold standard.
 
 ## The ruleset
 
@@ -27,7 +27,7 @@ running it needs nothing else:
 
 `typo3-14-gold` is a runnable **reference implementation** that scores 100 %
 against this ruleset; `typo3-project-standard` is the human-readable companion.
-Both are Netresearch-internal and optional.
+Both are Lufox-internal and optional.
 
 ## Use when
 
@@ -65,7 +65,7 @@ For **extension** repos use `typo3-conformance` instead.
 
 ## Related skills
 
-- [`typo3-conformance`](https://github.com/netresearch/typo3-conformance-skill)
+- [`typo3-conformance`](https://github.com/lufox-digital/typo3-conformance-skill)
   — extension quality/TER readiness (the sibling).
 - `enterprise-readiness` — generic supply-chain/OpenSSF hardening.
 - `docker-development`, `concourse-ci` — the underlying container/CI mechanics.
@@ -73,14 +73,14 @@ For **extension** repos use `typo3-conformance` instead.
 ## Compatibility
 
 TYPO3 v14.3 LTS (current gold target), PHP 8.4 baseline. Reference
-implementation (Netresearch-internal): `typo3-14-gold`.
+implementation (Lufox-internal): `typo3-14-gold`.
 
 ## Installation
 
-Add the Netresearch marketplace and install the plugin:
+Add the Lufox marketplace and install the plugin:
 
 ```
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install typo3-site-conformance
 ```
 
@@ -155,16 +155,16 @@ workflow, with the runner's `python3`.
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md):
   ownership, roles, and how decisions are made and disputes resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md):
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md):
   planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   thresholds, deadlines and the exception process for dependency (SCA) and
   static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md):
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
   who holds administrative access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries,
@@ -181,7 +181,7 @@ Checks that run on pull requests in this repository:
   zizmor on the workflow files, Dependency Review (pull requests only), and
   Composer Audit plus Opengrep SAST through the shared workflow in
   `netresearch/typo3-ci-workflows`. The SAST rules are in the organisation's
-  [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast).
+  [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast).
 - Template Drift (`check-template-drift.yml`): fails when a file governed by
   the `skill` template differs from it; `.github/template.yaml` lists the
   intentional exception (`lint.yml`).

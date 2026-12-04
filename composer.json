@@ -20,7 +20,7 @@
         "netresearch/agent-typo3-site-conformance": "self.version"
     },
     "support": {
-        "issues": "https://github.com/netresearch/typo3-site-conformance-skill/issues",
-        "source": "https://github.com/netresearch/typo3-site-conformance-skill"
+        "issues": "https://github.com/lufox-digital/typo3-site-conformance-skill/issues",
+        "source": "https://github.com/lufox-digital/typo3-site-conformance-skill"
     }
 }

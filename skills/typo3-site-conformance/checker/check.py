@@ -163,7 +163,7 @@ class Ctx:
     def __init__(self, root: pathlib.Path) -> None:
         self.root = root
         # The Composer project may live at the repo root OR under an `app/`
-        # wrapper (the Netresearch de-facto layout: infra at root, project in
+        # wrapper (the Lufox de-facto layout: infra at root, project in
         # app/). Detect it once; project-scoped reads use self.proj, while
         # infra (compose / ci / Dockerfile / .gitlab-ci) stays at the repo root.
         self.proj = root / "app" if (root / "app" / "composer.json").is_file() else root

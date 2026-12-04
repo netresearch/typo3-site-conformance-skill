@@ -4,7 +4,7 @@
 
 Transforming a `support/typo3-NN/app`-style repo (the de-facto pattern) into a
 gold-conformant one. The runnable reference end state is `typo3-14-gold`
-(Netresearch-internal); the authoritative rules are this skill's
+(Lufox-internal); the authoritative rules are this skill's
 `checker/rules.json`.
 
 ## The seven moves
